@@ -750,3 +750,104 @@ body {
     }
 
 }
+
+
+
+/* ================================
+   SECOND SEASON — OUR ETERNAL STORY
+   ================================ */
+.season-two-section {
+    width: min(100% - 32px, 920px);
+    margin: 70px auto;
+    padding: clamp(22px, 5vw, 56px);
+    color: var(--white, #fff);
+    background: linear-gradient(145deg, rgba(139, 53, 255, .09), rgba(5, 3, 8, .96) 42%, rgba(189, 128, 255, .06));
+    border: 1px solid rgba(189, 128, 255, .25);
+    border-radius: 22px;
+    box-shadow: 0 0 38px rgba(139, 53, 255, .10);
+    box-sizing: border-box;
+}
+.season-two-heading {
+    text-align: center;
+    margin: 0 auto 48px;
+}
+.season-kicker, .chapter-label {
+    color: var(--light-purple, #bd80ff);
+    letter-spacing: .18em;
+    font-size: .78rem;
+    font-weight: 700;
+}
+.season-two-heading h2 {
+    margin: 10px 0;
+    color: #fff;
+    font-size: clamp(2.2rem, 8vw, 4.2rem);
+    letter-spacing: .08em;
+    text-shadow: 0 0 22px rgba(139, 53, 255, .55);
+}
+.season-subtitle {
+    color: var(--light-purple, #bd80ff);
+    letter-spacing: .16em;
+    font-size: clamp(.9rem, 3vw, 1.15rem);
+}
+.season-line {
+    width: 90px;
+    height: 2px;
+    margin: 24px auto 0;
+    background: linear-gradient(90deg, transparent, #bd80ff, transparent);
+}
+.season-chapter {
+    padding: clamp(18px, 4vw, 34px);
+    margin: 0 0 34px;
+    background: rgba(0, 0, 0, .25);
+    border: 1px solid rgba(189, 128, 255, .16);
+    border-radius: 16px;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+}
+.season-chapter:last-child { margin-bottom: 0; }
+.season-chapter h3 {
+    color: #fff;
+    font-size: clamp(1.35rem, 4vw, 1.8rem);
+    line-height: 1.35;
+    margin: 10px 0 28px;
+}
+.season-chapter .story-subheading {
+    color: var(--light-purple, #bd80ff);
+    font-size: clamp(1.15rem, 3.5vw, 1.45rem);
+    margin: 42px 0 18px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(189, 128, 255, .18);
+}
+.season-chapter p {
+    color: var(--soft-white, #c9c1d4);
+    margin: 0 0 16px;
+    white-space: normal;
+}
+.season-chapter blockquote {
+    margin: 18px 0;
+    padding: 12px 18px;
+    color: #eadcff;
+    background: rgba(139, 53, 255, .09);
+    border-left: 3px solid var(--purple, #8b35ff);
+    border-radius: 0 10px 10px 0;
+}
+.season-chapter .story-signature {
+    margin-top: 28px;
+    color: var(--light-purple, #bd80ff);
+    text-align: right;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+@media (max-width: 600px) {
+    .season-two-section {
+        width: calc(100% - 20px);
+        margin: 42px auto;
+        padding: 16px 10px;
+        border-radius: 16px;
+    }
+    .season-chapter {
+        padding: 18px 14px;
+        border-radius: 12px;
+    }
+    .season-chapter p { line-height: 1.8; }
+}
