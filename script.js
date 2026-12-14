@@ -1,4 +1,3 @@
-
 // =================================
 // PROJECT ETERNAL.exe
 // MAIN INTERACTIONS
@@ -25,4 +24,3 @@ enterButton.addEventListener("click", () => {
     });
 
 });
-
